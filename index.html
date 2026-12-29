@@ -39,9 +39,9 @@ select,input{background:#111c27;color:var(--txt);border:1px solid var(--line);bo
 <script>
 const plans={
 monday:{label:"Pondělí – Horní část A",items:[["Shyby","4 × 7",4,30,120],["Kliky","4 × 20",4,40,90],["Přítahy jednoruček","3 × 12",3,45,75],["Tlaky jednoruček","3 × 15",3,40,90],["Bicepsové zdvihy","2 × 12",2,35,60],["Spodní shyby","5 × 4",5,30,90]]},
-tuesday:{label:"Úterý – Nohy + core",items:[["Goblet dřepy s jednoručkou","4 × 15",4,45,90],["Rumunský mrtvý tah s jednoručkami","3 × 15",3,45,90],["Výpady","3 × 15 na nohu",3,50,90],["Zvedání nohou vleže","3 × 15",3,35,60],["Zvedání kolen do stran na hrazdě","3 × 12",3,40,60],["Posilovací kolečko","3 × 6–10",3,35,75],["Plank","2 × 60 s",2,60,60]]},
+tuesday:{label:"Úterý – Nohy + core",items:[["Goblet dřepy s jednoručkou","4 × 15",4,45,90],["Rumunský mrtvý tah s jednoručkami","3 × 15",3,45,90],["Výpady","3 × 15 na nohu",3,50,90],["Zvedání nohou vleže","3 × 15",3,35,60],["Zvedání kolen do stran na hrazdě","3 × 12",3,40,60],["Posilovací kolečko","3 × 8",3,35,75],["Plank","2 × 60 s",2,60,60]]},
 thursday:{label:"Čtvrtek – Horní část B",items:[["Shyby","4 × 7",4,30,120],["Kliky","4 × 20",4,40,90],["Přítahy jednoruček","3 × 12",3,45,75],["Tlaky jednoruček","3 × 15",3,40,90],["Bicepsové zdvihy","2 × 12",2,35,60],["Spodní shyby","5 × 4",5,30,90]]},
-saturday:{label:"Sobota – Nohy + core",items:[["Goblet dřepy s jednoručkou","4 × 15",4,45,90],["Rumunský mrtvý tah s jednoručkami","3 × 15",3,45,90],["Výpady","3 × 15 na nohu",3,50,90],["Zvedání nohou vleže","3 × 15",3,35,60],["Zvedání kolen do stran na hrazdě","3 × 12",3,40,60],["Posilovací kolečko","3 × 6–10",3,35,75],["Plank","2 × 60 s",2,60,60]]}};
+saturday:{label:"Sobota – Nohy + core",items:[["Goblet dřepy s jednoručkou","4 × 15",4,45,90],["Rumunský mrtvý tah s jednoručkami","3 × 15",3,45,90],["Výpady","3 × 15 na nohu",3,50,90],["Zvedání nohou vleže","3 × 15",3,35,60],["Zvedání kolen do stran na hrazdě","3 × 12",3,40,60],["Posilovací kolečko","3 × 8",3,35,75],["Plank","2 × 60 s",2,60,60]]}};
 const STORE="treninkovyDenik_v2";
 let saved=load(),day="tuesday",idx=0,phase="ready",left=45,duration=45,set=1,paused=false,timer=null,elapsedTimer=null,elapsed=0,done=new Set(),pending=false;
 const $=id=>document.getElementById(id),item=()=>plans[day].items[idx];
